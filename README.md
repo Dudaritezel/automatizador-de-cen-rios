@@ -1,0 +1,1 @@
+# automatizador-de-cen-rios
